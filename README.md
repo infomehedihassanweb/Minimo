@@ -1,2 +1,2 @@
 # Minimo
-Try to creating a hw project and uploads.
+https://infomehedihassanweb.github.io/Minimo/
